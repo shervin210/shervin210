@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="24" font-weight="700" text-anchor="middle">
+  <rect width="800" height="460" rx="28" fill="#0B0F1F"/>
+  <g fill="none" stroke="#6D5BD0" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="4 8">
+    <ellipse cx="400" cy="230" rx="140" ry="65"/>
+    <ellipse cx="400" cy="230" rx="235" ry="125"/>
+    <ellipse cx="400" cy="230" rx="320" ry="190"/>
+  </g>
+  <circle cx="400" cy="230" r="48" fill="#7C3AED">
+    <animate attributeName="r" values="44;54;44" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <text x="400" y="240" fill="#fff" font-size="30">SM</text>
+
+  <g>
+    <rect x="-55" y="-22" width="110" height="44" rx="22" fill="#42B883"/><text y="8" fill="#fff">Vue</text>
+    <animateMotion dur="12s" repeatCount="indefinite" path="M260,230 a140,65 0 1,0 280,0 a140,65 0 1,0 -280,0"/>
+  </g>
+  <g>
+    <rect x="-55" y="-22" width="110" height="44" rx="22" fill="#00A86B"/><text y="8" fill="#fff">Nuxt</text>
+    <animateMotion dur="12s" begin="-6s" repeatCount="indefinite" path="M260,230 a140,65 0 1,0 280,0 a140,65 0 1,0 -280,0"/>
+  </g>
+  <g>
+    <rect x="-60" y="-22" width="120" height="44" rx="22" fill="#0EA5E9"/><text y="8" fill="#fff">React</text>
+    <animateMotion dur="18s" repeatCount="indefinite" path="M165,230 a235,125 0 1,0 470,0 a235,125 0 1,0 -470,0"/>
+  </g>
+  <g>
+    <rect x="-60" y="-22" width="120" height="44" rx="22" fill="#334155"/><text y="8" fill="#fff">Next.js</text>
+    <animateMotion dur="18s" begin="-9s" repeatCount="indefinite" path="M165,230 a235,125 0 1,0 470,0 a235,125 0 1,0 -470,0"/>
+  </g>
+  <g>
+    <rect x="-70" y="-22" width="140" height="44" rx="22" fill="#3178C6"/><text y="8" fill="#fff">TypeScript</text>
+    <animateMotion dur="26s" repeatCount="indefinite" path="M80,230 a320,190 0 1,0 640,0 a320,190 0 1,0 -640,0"/>
+  </g>
+  <g>
+    <rect x="-65" y="-22" width="130" height="44" rx="22" fill="#EF4444"/><text y="8" fill="#fff">Laravel</text>
+    <animateMotion dur="26s" begin="-8.7s" repeatCount="indefinite" path="M80,230 a320,190 0 1,0 640,0 a320,190 0 1,0 -640,0"/>
+  </g>
+  <g>
+    <rect x="-65" y="-22" width="130" height="44" rx="22" fill="#8B5CF6"/><text y="8" fill="#fff">Three.js</text>
+    <animateMotion dur="26s" begin="-17.3s" repeatCount="indefinite" path="M80,230 a320,190 0 1,0 640,0 a320,190 0 1,0 -640,0"/>
+  </g>
+</svg>
