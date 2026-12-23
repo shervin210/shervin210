@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 120">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#g)" d="M0 60 Q200 10 400 60 T800 60 V120 H0 Z">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite" values="M0 60 Q200 10 400 60 T800 60 V120 H0 Z;M0 60 Q200 110 400 60 T800 60 V120 H0 Z;M0 60 Q200 10 400 60 T800 60 V120 H0 Z"/>
+  </path>
+</svg>
