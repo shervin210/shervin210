@@ -27,8 +27,6 @@ const shervin = {
 
 <img src="https://raw.githubusercontent.com/shervin210/shervin210/main/assets/orbit.svg" width="100%" alt="tech orbit" />
 
-<img src="https://raw.githubusercontent.com/shervin210/shervin210/output/snake.svg" width="100%" alt="snake" />
-
 ## 🛠 Arsenal
 
 <div align="center">
@@ -39,7 +37,7 @@ const shervin = {
 
 <div align="center">
 <img src="https://streak-stats.demolab.com?user=shervin210&theme=tokyonight&hide_border=true" width="100%" />
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shervin210&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+<img src="https://raw.githubusercontent.com/shervin210/shervin210/output/snake.svg" width="100%" alt="snake" />
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:2563EB&height=120&section=footer" width="100%" />
+<img src="https://raw.githubusercontent.com/shervin210/shervin210/main/assets/footer.svg" width="100%" alt="footer" />
