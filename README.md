@@ -41,3 +41,5 @@ const shervin = {
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:2563EB&height=120&section=footer" width="100%" />
+
+<img src="https://raw.githubusercontent.com/shervin210/shervin210/output/snake.svg" width="100%" alt="snake" />
